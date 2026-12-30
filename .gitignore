@@ -1,0 +1,50 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.*
+credentials.*
+PROJECT_NOTES.md
+
+# User-specific settings and logs
+*.user
+*.suo
+*.log
+ayarlar.ini
+dinamik-ada.log
+
+# IDE and generated build output
+.vs/
+.idea/
+**/bin/
+**/obj/
+**/node_modules/
+**/Debug/
+**/Release/
+outputs/
+rollback-snapshot-*/
+DinamikAda/
+source/
+tooling/
+*-deploy-result.txt
+native-port/TEST_RAPORU.md
+native-port/ayarlar-before-*.ini
+native-port/*icon-preview.*
+
+# Compiled application files
+*.exe
+*.pdb
+*.ilk
+*.obj
+*.o
+*.dll
+*.res
+!native-port/DinamikAda.res
+
+# OS-generated files
+Thumbs.db
+Desktop.ini
