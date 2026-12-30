@@ -10,6 +10,10 @@ Dinamik Ada, Windows 10/11 için Türkçe, x64 masaüstü adasıdır. Medya, saa
 
 Uygulamanın kullandığı `libc++.whl` ve `libunwind.whl` çalışma zamanı dosyaları `native-port/` içindedir.
 
+## Hazır kurulum (Windows x64)
+
+Format sonrası kuruluma başlamak için [v1.0.0 Release sayfasından](https://github.com/ckyusuf46/dinamik-ada/releases/tag/v1.0.0) `DinamikAda-Kurulum.exe` dosyasını indirin ve çalıştırın. Kurulum kullanıcı hesabına yapılır; yönetici izni gerektirmez. İsteğe bağlı olarak aynı sayfadaki `SHA256SUMS.txt` ile EXE'nin bütünlüğünü doğrulayabilirsiniz.
+
 ## Derleme ve kurulum paketi
 
 1. Depoyu klonlayın.
